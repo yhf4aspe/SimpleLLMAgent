@@ -1,6 +1,6 @@
 import dashscope
 
-lyn_api_key = 'sk-02d1d8d06cd54a189972dcb1aae2f657'
+lyn_api_key = 'xxx' # get api-key from qwen. https://help.aliyun.com/zh/model-studio/first-api-call-to-qwen?spm=a2c4g.11186623.help-menu-2400256.d_0_0_1.1ffd3e984Pfgqz&scm=20140722.H_2840915._.OR_help-T_cn~zh-V_1
 
 model_qwen_max = 'qwen-max'
 
